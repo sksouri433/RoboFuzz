@@ -10,7 +10,7 @@
 ## What is RoboFuzz
 RoboFuzz, named in honor of the late, great Mr.Fuzz, our childhood hamster, is a type of autonomous maze solving robot called a Micromouse. Micromouse is an international robotics competition in which competitors compete to design and build the fastest autonomous maze-solving robot. 
 
-To learn more about Micromouse, the competitions history, and the engineering challenges involved, I highly recommend this video (https://youtu.be/ZMQbHMgK2rw) from Veritasium. Although there is still much firmware development to be done to get RoboFuzz solving autonomous mazes, the hardware is mostly complete and RoboFuzz is capable of maintaining his heading like a compass as the ground moves beneath him and acting like a clingy follower bot that eagerly follows any object in front of him.
+To learn more about Micromouse, the competitions history, and the engineering challenges involved, I highly recommend this video (https://youtu.be/ZMQbHMgK2rw) from Veritasium. Although there is still much firmware development to be done to get RoboFuzz solving  mazes autonomously, the hardware is mostly complete and RoboFuzz is capable of maintaining his heading like a compass as the ground moves beneath him and acting like a clingy follower bot that eagerly follows any object in front of him.
 
 ## Features
 - Battery Charging via USB-C
@@ -18,7 +18,7 @@ To learn more about Micromouse, the competitions history, and the engineering ch
 - 2 Magnetic Encoders to Sense Wheel Position
 - Gyro and Accelerometer to Maintain Heading
 
-## Images
+## Assembled Boards
 <table align="center">
   <tr>
     <td align="center">
@@ -39,6 +39,7 @@ To learn more about Micromouse, the competitions history, and the engineering ch
 </table>
 
 ## Schematic
+Note: PDF and KiCad schematics can be found in the project files
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Power.svg)
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Main%20MCU.svg)
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Peripherals.svg)
@@ -77,6 +78,7 @@ The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up.
     </td>
   </tr>
 </table>
+
 ## Compass Mode
 In this mode, RoboFuzz uses his on-board gyroscope and accelerometer to lock on to a heading as the ground beneath him moves. Every millisecond, the robot is calculating its change in heading and commanding the motors to exactly counteract that change. This makes the robot look stationary even though the surface beneath it is moving.
 <br>
