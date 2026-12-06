@@ -67,12 +67,12 @@ To learn more about Micromouse, the competitions history, and the engineering ch
   </tr>
   <tr>
     <td align="center">
-      <img src="Pictures_and_Videos/Micromouse_V3-F_Cu.svg" width="400"><br>
-      <em>Board Layout – View 5</em>
+      <img src="Pictures_and_Videos/Kicad_3D_Front.png" width="400"><br>
+      <em>3D Front View</em>
     </td>
     <td align="center">
-      <img src="Pictures_and_Videos/Micromouse_V3-F_Cu.svg" width="400"><br>
-      <em>Board Layout – View 6</em>
+      <img src="Pictures_and_Videos/Kicad_3D_Back.png" width="400"><br>
+      <em>3D Back View</em>
     </td>
   </tr>
 </table>
