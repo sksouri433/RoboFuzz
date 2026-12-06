@@ -38,10 +38,14 @@ To learn more about Micromouse, the competitions history, and the engineering ch
   </tr>
 </table>
 
-# Compass Mode
-In this mode, RoboFuzz uses his on-board gyroscope and accelerometer to lock on to a heading as the ground beneath him moves.  
+## Compass Mode
+In this mode, RoboFuzz uses his on-board gyroscope and accelerometer to lock on to a heading as the ground beneath him moves. Every millisecond, the robot is calculating its change in heading and commanding the motors to exactly counteract that change. This makes the robot look stationary even though the surface beneath it is moving.
 <br>
+
 [![Watch RoboFuzz Video](Pictures_and_Videos/Compass_Mode_Thumbnail.png)](https://youtu.be/XTLIY2VgkJg)
+
+## Follower Mode
+
 
 
 
