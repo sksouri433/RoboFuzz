@@ -12,6 +12,12 @@ RoboFuzz, named in honor of the late, great Mr.Fuzz, our childhood hamster, is a
 
 To learn more about Micromouse, the competitions history, and the engineering challenges involved, I highly recommend this video (https://youtu.be/ZMQbHMgK2rw) from Veritasium. Although there is still much firmware development to be done to get RoboFuzz solving autonomous mazes, the hardware is mostly complete and RoboFuzz is capable of maintaining his heading like a compass as the ground moves beneath him and acting like a clingy follower bot that eagerly follows any object in front of him.
 
+## Features
+- Battery Charging via USB-C
+- 4 IR Transmitters and 4 IR Receivers (RoboFuzz's Eyes)
+- 2 Magnetic Encoders to Sense Wheel Position
+- Gyro and Accelerometer to Maintain Heading
+
 ## Images
 <table align="center">
   <tr>
