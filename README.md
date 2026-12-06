@@ -1,7 +1,7 @@
 # RoboFuzz
 
 <p align="center">
-  <<img src="Pictures_and_Videos/RoboFuzz_Assembled.jpg" alt="RoboFuzz Assembled" width="400">
+  <img src="Pictures_and_Videos/RoboFuzz_Assembled.jpg" alt="RoboFuzz Assembled" width="400">
 </p>
 
 RoboFuzz, named in honor of the late, great Mr.Fuzz, our childhood hamster, is a type of autonomous maze solving robot called a Micromouse. Micromouse is an international robotics competition in which competitors compete to design and build the fastest autonomous maze-solving robot. 
