@@ -45,6 +45,8 @@ In this mode, RoboFuzz uses his on-board gyroscope and accelerometer to lock on 
 [![Watch Compass Mode](Pictures_and_Videos/Compass_Mode_Thumbnail.png)](https://youtu.be/XTLIY2VgkJg)
 
 ## Follower Mode
+In this mode, RoboFuzz locks on to the object in front of him using his IR sensors and tries to maintain both distance and angle to that object. As the object moves, RoboFuzz follows eagerly like a clingy follower bot.
+<br>
 
 [![Watch Follower Mode](Pictures_and_Videos/Follower_Mode_Thumbnail.png)](https://youtu.be/xNe1rKq-ihw)
 
