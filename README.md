@@ -44,6 +44,7 @@ To learn more about Micromouse, the competitions history, and the engineering ch
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Peripherals.svg)
 
 ## Board Layout
+The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up. 
 <table align="center">
   <tr>
     <td align="center">
