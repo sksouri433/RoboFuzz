@@ -38,7 +38,7 @@ To learn more about Micromouse, the competitions history, and the engineering ch
   </tr>
 </table>
 
-#Compass Mode
+# Compass Mode
 [![Watch RoboFuzz Video](Pictures_and_Videos/Compass_Mode_Thumbnail.png)](https://youtu.be/XTLIY2VgkJg)
 
 
