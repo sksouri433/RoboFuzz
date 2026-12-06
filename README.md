@@ -13,21 +13,21 @@ RoboFuzz, named in honor of the late, great Mr.Fuzz, our childhood hamster, is a
 To learn more about Micromouse, the competitions history, and the engineering challenges involved, I highly recommend this video (https://youtu.be/ZMQbHMgK2rw) from Veritasium. Although there is still much firmware development to be done to get RoboFuzz solving autonomous mazes, the hardware is mostly complete and RoboFuzz is capable of maintaining his heading like a compass as the ground moves beneath him and acting like a clingy follower bot that eagerly follows any object in front of him.
 
 ## Images
-<table style="border: 3px solid black; border-collapse: collapse;">
+<table align="center">
   <tr>
-    <td align="center" style="border: 3px solid black; padding: 10px;">
-      <img src="Pictures_and_Videos/RoboFuzz_Assembled.jpg" width="300"><br>
-      <em>Top Left Caption</em>
+    <td align="center">
+      <img src="Pictures_and_Videos/Assembled_Main_Board_Front.jpg" width="300"><br>
+      <em>Main Board Assembled (Top)</em>
     </td>
-    <td align="center" style="border: 3px solid black; padding: 10px;">
-      <img src="Pictures_and_Videos/RoboFuzz_Assembled.jpg" width="300"><br>
-      <em>Top Right Caption</em>
+    <td align="center">
+      <img src="Pictures_and_Videos/Assembled_Main_Board_Back.jpg" width="300"><br>
+      <em>Main Board Assembled (Bottom)</em>
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" style="border: 3px solid black; padding: 10px;">
-      <img src="Pictures_and_Videos/RoboFuzz_Assembled.jpg" width="300"><br>
-      <em>Bottom Caption</em>
+    <td colspan="2" align="center">
+      <img src="Pictures_and_Videos/Assembled_Encoder_Board.jpg" width="300"><br>
+      <em>Encoder Board Assembled</em>
     </td>
   </tr>
 </table>
