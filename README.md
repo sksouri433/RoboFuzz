@@ -44,8 +44,38 @@ To learn more about Micromouse, the competitions history, and the engineering ch
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Peripherals.svg)
 
 ## Board Layout
-![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-F_Cu.svg)
-
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="Pictures_and_Videos/Micromouse_V3-F_Cu.svg" width="400"><br>
+      <em>Layer 1 - Signal/Power</em>
+    </td>
+    <td align="center">
+      <img src="Pictures_and_Videos/Micromouse_V3-In1_Cu.svg" width="400"><br>
+      <em>Layer 2 - Ground</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="Pictures_and_Videos/Micromouse_V3-In2_Cu.svg" width="400"><br>
+      <em>Layer 3 - Power</em>
+    </td>
+    <td align="center">
+      <img src="Pictures_and_Videos/Micromouse_V3-B_Cu.svg" width="400"><br>
+      <em>Layer 4 - Signal</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="Pictures_and_Videos/Micromouse_V3-F_Cu.svg" width="400"><br>
+      <em>Board Layout – View 5</em>
+    </td>
+    <td align="center">
+      <img src="Pictures_and_Videos/Micromouse_V3-F_Cu.svg" width="400"><br>
+      <em>Board Layout – View 6</em>
+    </td>
+  </tr>
+</table>
 ## Compass Mode
 In this mode, RoboFuzz uses his on-board gyroscope and accelerometer to lock on to a heading as the ground beneath him moves. Every millisecond, the robot is calculating its change in heading and commanding the motors to exactly counteract that change. This makes the robot look stationary even though the surface beneath it is moving.
 <br>
