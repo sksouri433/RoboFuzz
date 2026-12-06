@@ -38,10 +38,9 @@ To learn more about Micromouse, the competitions history, and the engineering ch
   </tr>
 </table>
 
-#Test
+#Compass Mode
+[![Watch RoboFuzz Video](Pictures_and_Videos/Compass_Mode_Thumbnail.png)](https://youtu.be/XTLIY2VgkJg)
 
-
-<video src="Pictures_and_Videos/Compass_Mode.mp4" width="320" height="240" controls></video>
 
 
 
