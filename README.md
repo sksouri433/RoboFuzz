@@ -81,13 +81,13 @@ The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up. This stack up is 
 </table>
 
 ## Compass Mode
-In this mode, RoboFuzz uses his on-board gyroscope and accelerometer to lock on to a heading as the ground beneath him moves. Every millisecond, the robot is calculating its change in heading and commanding the motors to exactly counteract that change. This makes the robot look stationary even though the surface beneath it is moving.
+In this mode, the micromouse uses its on-board gyroscope and accelerometer to lock on to a heading as the ground beneath it moves. Every millisecond, the robot is calculates its change in heading and commands the motors to exactly counteract that change. This makes the robot look stationary even though the surface beneath it is moving.
 <br>
 
 [![Watch Compass Mode](Pictures_and_Videos/Compass_Mode_Thumbnail.png)](https://youtu.be/XTLIY2VgkJg)
 
 ## Follower Mode
-In this mode, RoboFuzz locks on to the object in front of him using his IR sensors and tries to maintain both distance and angle to that object. As the object moves, RoboFuzz follows eagerly like a clingy follower bot.
+In this mode, the micromouse locks on to the object in front of it using his IR sensors and tries to maintain both distance and angle to that object. As the object moves, the micromouse follows along eagerly.
 <br>
 
 [![Watch Follower Mode](Pictures_and_Videos/Follower_Mode_Thumbnail.png)](https://youtu.be/xNe1rKq-ihw)
