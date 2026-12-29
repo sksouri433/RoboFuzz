@@ -8,44 +8,45 @@
 <br>
 
 ## What is RoboFuzz
-RoboFuzz, named in honor of the late, great Mr.Fuzz, our childhood hamster, is a type of autonomous maze solving robot called a Micromouse. Micromouse is an international robotics competition in which competitors compete to design and build the fastest autonomous maze-solving robot. 
+RoboFuzz is a type of autonomous maze-solving robot called a Micromouse. Micromouse is an international robotics competition in which competitors work to design, build, and program the fastest maze-solving robot. The competition is rich with engineering challenges in the domains of electrical, mechanical, software, and robotics engineering. At the same time, the project can be built and tested in your living room without the need for any extravagant equipment or components. This makes Micromouse the perfect project for exercising the engineering muscle while also building something fun and interesting. 
 
-To learn more about Micromouse, the competitions history, and the engineering challenges involved, I highly recommend this video (https://youtu.be/ZMQbHMgK2rw) from Veritasium. Although there is still much firmware development to be done to get RoboFuzz solving  mazes autonomously, the hardware is mostly complete and RoboFuzz is capable of maintaining his heading like a compass as the ground moves beneath him and acting like a clingy follower bot that eagerly follows any object in front of him.
+Although there is still much firmware development to be done to get RoboFuzz solving mazes autonomously, the hardware is complete and the micromouse is capable of maintaining its heading like a compass as the ground moves beneath it and acting like a clingy follower bot that eagerly follows the object in front of it.
 
 ## Features
-- Battery Charging via USB-C
-- 4 IR Transmitters and 4 IR Receivers (RoboFuzz's Eyes)
-- 2 Magnetic Encoders to Sense Wheel Position
-- Gyro and Accelerometer to Maintain Heading
+- LiPo Battery Charging via USB-C
+- 4 IR Transmitters and 4 IR Receivers for Wall Detection
+- 2 Magnetic Encoders to Sense Wheel Rotation
+- Gyro and Accelerometer to Maintain Heading Sense Changes in Heading
+- Differential DC Motor Drive
 
 ## Assembled Boards
 <table align="center">
   <tr>
     <td align="center">
       <img src="Pictures_and_Videos/Assembled_Main_Board_Front.jpg" width="300"><br>
-      <em>Main Board Assembled (Top)</em>
+      <em>Assembled Main Board (Top)</em>
     </td>
     <td align="center">
       <img src="Pictures_and_Videos/Assembled_Main_Board_Back.jpg" width="300"><br>
-      <em>Main Board Assembled (Bottom)</em>
+      <em>Assembled Main Board (Bottom)</em>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <img src="Pictures_and_Videos/Assembled_Encoder_Board.jpg" width="300"><br>
-      <em>Encoder Board Assembled</em>
+      <em>Assembled Encoder Board</em>
     </td>
   </tr>
 </table>
 
 ## Schematic
-Note: PDF and KiCad schematics can be found in the project files
+View PDF Schematic: [Micromouse Schematic](Schematic_PDF/Micromouse_V3.pdf)
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Power.svg)
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Main%20MCU.svg)
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Peripherals.svg)
 
 ## Board Layout
-The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up. 
+The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up. This stack up is optimal for signal and power integrity even though the interfaces on the board are relatively low speed. Additionally, this stack up significantly improves routability compared to a 2-layer PCB as power and ground can be distributed using vias instead of traces and the cost differential is negligible.
 <table align="center">
   <tr>
     <td align="center">
