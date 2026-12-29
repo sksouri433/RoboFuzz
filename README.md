@@ -87,7 +87,7 @@ In this mode, the micromouse uses its on-board gyroscope and accelerometer to lo
 [![Watch Compass Mode](Pictures_and_Videos/Compass_Mode_Thumbnail.png)](https://youtu.be/XTLIY2VgkJg)
 
 ## Follower Mode
-In this mode, the micromouse locks on to the object in front of it using his IR sensors and tries to maintain both distance and angle to that object. As the object moves, the micromouse follows along eagerly.
+In this mode, the micromouse locks on to the object in front of it using its IR sensors and tries to maintain both distance and angle to that object. As the object moves, the micromouse follows along eagerly.
 <br>
 
 [![Watch Follower Mode](Pictures_and_Videos/Follower_Mode_Thumbnail.png)](https://youtu.be/xNe1rKq-ihw)
