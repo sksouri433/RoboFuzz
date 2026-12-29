@@ -8,15 +8,15 @@
 <br>
 
 ## What is RoboFuzz
-RoboFuzz is a type of autonomous maze-solving robot called a Micromouse. Micromouse is an international robotics competition in which competitors work to design, build, and program the fastest maze-solving robot. The competition is rich with engineering challenges in the domains of electrical, mechanical, software, and robotics engineering. At the same time, the project can be built and tested in your living room without the need for any extravagant equipment or components. This makes Micromouse the perfect project for exercising the engineering muscle while also building something fun and interesting. 
+RoboFuzz is a type of autonomous maze-solving robot called a Micromouse. Micromouse is an international robotics competition in which competitors work to design, build, and program the fastest maze-solving robot. The competition is rich with engineering challenges in the domains of electrical, mechanical, software, and robotics engineering. At the same time, the project can be built and tested in your living room without the need for any extravagant equipment or components. This makes Micromouse the perfect project for exercising the engineering muscles while also building something fun and interesting. 
 
-Although there is still much firmware development to be done to get RoboFuzz solving mazes autonomously, the hardware is complete and the micromouse is capable of maintaining its heading like a compass as the ground moves beneath it and acting like a clingy follower bot that eagerly follows the object in front of it.
+Although there is still a significant firmware effort until RoboFuzz is solving mazes autonomously, the hardware is complete and the micromouse is capable of maintaining its heading like a compass as the ground moves beneath it and acting like a clingy follower bot that eagerly follows the object in front of it.
 
 ## Features
 - LiPo Battery Charging via USB-C
 - 4 IR Transmitters and 4 IR Receivers for Wall Detection
 - 2 Magnetic Encoders to Sense Wheel Rotation
-- Gyro and Accelerometer to Maintain Heading Sense Changes in Heading
+- Gyro and Accelerometer to Sense Changes in Heading
 - Differential DC Motor Drive
 
 ## Assembled Boards
