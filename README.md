@@ -46,7 +46,7 @@ View PDF Schematic: [Micromouse Schematic](Schematic_PDF/Micromouse_V3.pdf)
 ![Circuit Diagram](Pictures_and_Videos/Micromouse_V3-Peripherals.svg)
 
 ## Board Layout
-The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up. This stack up is optimal for signal and power integrity even though the interfaces on the board are relatively low speed. Additionally, this stack up significantly improves routability compared to a 2-layer PCB as power and ground can be distributed using vias instead of traces and the cost differential is negligible.
+The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up. This stack up is optimal for signal and power integrity even though the interfaces on the board are relatively low speed. Additionally, this stack up significantly improves routability compared to a 2-layer PCB as power and ground can be distributed using vias instead of traces and the cost differential is negligible when compared to a 2 layer pcb.
 <table align="center">
   <tr>
     <td align="center">
