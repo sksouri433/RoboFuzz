@@ -81,7 +81,7 @@ The board is a 4-layer design with a Sig/Gnd/Pwr/Sig stack up. This stack up is 
 </table>
 
 ## Compass Mode
-In this mode, the micromouse uses its on-board gyroscope and accelerometer to lock on to a heading as the ground beneath it moves. Every millisecond, the robot is calculates its change in heading and commands the motors to exactly counteract that change. This makes the robot look stationary even though the surface beneath it is moving.
+In this mode, the micromouse uses its on-board gyroscope and accelerometer to lock on to a heading as the ground beneath it moves. Every millisecond, the robot calculates its change in heading and commands the motors to exactly counteract that change. This makes the robot look stationary even though the surface beneath it is moving.
 <br>
 
 [![Watch Compass Mode](Pictures_and_Videos/Compass_Mode_Thumbnail.png)](https://youtu.be/XTLIY2VgkJg)
